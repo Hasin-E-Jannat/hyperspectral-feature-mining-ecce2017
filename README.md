@@ -63,4 +63,5 @@ The ground truth contains 16 distinct agricultural, forestry, and structural lan
 | **0** | *Unlabeled Background* | 10,776 | Non-classified Pixels |
 
 ---
-
+## Citation & Related Publications
+**Link / DOI:** [https://ieeexplore.ieee.org/document/7912965]
